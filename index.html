@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Mini E-commerce Interativo</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Mini E-commerce Interativo em HTML, CSS e JavaScript puro." />
+
+  <!-- Tema dinâmico via JS (dark / light / creative) -->
+  <link id="themeStylesheet" rel="stylesheet" href="css/styles-dark.css" />
+</head>
+
+<body>
+  <div class="page">
+    <!-- TOPO -->
+    <header class="topbar">
+      <div class="topbar-left">
+        <div class="logo">
+          <span class="logo-mark">●</span>
+          <span class="logo-text">Mini<span>Shop</span></span>
+        </div>
+
+        <div class="search-wrapper">
+          <input
+            id="searchInput"
+            type="search"
+            placeholder="Buscar produtos..."
+            aria-label="Buscar produtos"
+          />
+        </div>
+      </div>
+
+      <div class="topbar-right">
+        <div class="theme-switcher" aria-label="Trocar tema">
+          <button class="theme-btn" data-theme="dark" title="Tema Dark">Dark</button>
+          <button class="theme-btn" data-theme="light" title="Tema Light">Light</button>
+          <button class="theme-btn" data-theme="creative" title="Tema Creative">Creative</button>
+        </div>
+
+        <div class="favorites-wrapper">
+          <button
+            id="favoritesToggleBtn"
+            class="icon-btn favorites-toggle-btn"
+            aria-pressed="false"
+            title="Mostrar apenas favoritos"
+          >
+            <span class="favorite-icon">♡</span>
+          </button>
+        </div>
+
+        <button id="cartToggleBtn" class="cart-toggle-btn" aria-label="Abrir carrinho">
+          <span class="cart-icon">🛒</span>
+          <span id="cartCountBadge" class="cart-count-badge">0</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- FILTROS -->
+    <section class="filters-bar">
+      <div class="filters-group">
+        <label class="filter-label">Categoria</label>
+        <div id="categoryPills" class="pill-group">
+          <!-- pills de categoria geradas via JS -->
+        </div>
+      </div>
+
+      <div class="filters-group">
+        <label class="filter-label">Faixa de preço</label>
+        <div class="price-filter">
+          <input
+            id="priceRange"
+            type="range"
+            min="0"
+            max="1000"
+            step="50"
+            value="1000"
+          />
+          <span id="priceRangeLabel" class="price-range-label">Até R$ 1000,00</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- LAYOUT PRINCIPAL -->
+    <main class="layout-main">
+      <!-- LISTA DE PRODUTOS -->
+      <section class="products-section">
+        <div id="productsGrid" class="products-grid">
+          <!-- cards de produto via JS -->
+        </div>
+
+        <div id="emptyState" class="empty-state hidden">
+          <h2>Nenhum produto encontrado</h2>
+          <p>Tente ajustar a busca ou os filtros.</p>
+        </div>
+      </section>
+
+      <!-- CARRINHO LATERAL -->
+      <aside id="cartSidebar" class="cart-sidebar">
+        <header class="cart-header">
+          <h2>Carrinho</h2>
+          <button id="closeCartBtn" class="icon-btn" aria-label="Fechar carrinho">✕</button>
+        </header>
+
+        <div id="cartItemsContainer" class="cart-items">
+          <!-- itens do carrinho via JS -->
+        </div>
+
+        <footer class="cart-footer">
+          <div class="cart-summary">
+            <span>Total</span>
+            <span id="cartTotal" class="cart-total-value">R$ 0,00</span>
+          </div>
+          <button id="checkoutBtn" class="btn-primary">Finalizar compra</button>
+        </footer>
+      </aside>
+
+      <!-- Overlay do carrinho (mobile) -->
+      <div id="cartOverlay" class="cart-overlay"></div>
+    </main>
+
+    <!-- Toasts -->
+    <div id="toastContainer" class="toast-container"></div>
+  </div>
+
+  <!-- JS principal (módulos) -->
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

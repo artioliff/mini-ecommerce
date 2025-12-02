@@ -1,0 +1,37 @@
+[
+  {
+    "id": "prod-001",
+    "name": "Fone JBL Wireless",
+    "category": "Áudio",
+    "price": 288.99,
+    "image": "img/headphones-01.jpg"
+  },
+  {
+    "id": "prod-002",
+    "name": "Mouse Logitech MX Master 3S",
+    "category": "Periféricos",
+    "price": 587.09,
+    "image": "img/mouse-01.jpg"
+  },
+  {
+    "id": "prod-003",
+    "name": "Teclado Logitech MX Keys Mini",
+    "category": "Periféricos",
+    "price": 749.9,
+    "image": "img/keyboard-01.jpg"
+  },
+  {
+    "id": "prod-004",
+    "name": "Notebook Slim Pro 14”",
+    "category": "Notebooks",
+    "price": 30000.0,
+    "image": "img/laptop-01.jpg"
+  },
+  {
+    "id": "prod-005",
+    "name": "Monitor 27” 2K",
+    "category": "Monitores",
+    "price": 1899.9,
+    "image": "img/monitor-01.jpg"
+  }
+]
